@@ -24,3 +24,5 @@ Use a centered anchor for symmetrical scaling and reserve 4% extra space. Each b
 Run `luau test.luau` from the checkout to verify scale priority. In Studio check mouse hover, gamepad selection and touch activation. Try rapid taps, then remove the panel during a pulse and check Output for errors. Offline tests cover scale selection only.
 
 MIT licensed.
+
+[Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [MIT](LICENSE)
